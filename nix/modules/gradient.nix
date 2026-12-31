@@ -916,6 +916,7 @@ in {
             /index.html "${indexContentSecurityPolicy}";
           }
           map $uri $gradient_cache_control {
+            default "no-cache";
             /index.html "no-cache";
             "~${hashedAssetPathPattern}" "${hashedAssetCacheControl}";
           }
