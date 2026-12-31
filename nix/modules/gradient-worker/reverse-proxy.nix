@@ -42,8 +42,6 @@ in {
               proxy_connect_timeout 90d;
               proxy_send_timeout 90d;
               proxy_read_timeout 90d;
-
-              worker_rlimit_nofile 32768;
             '';
           };
         };
