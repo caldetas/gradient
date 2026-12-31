@@ -95,7 +95,6 @@
       proxy_set_header X-Forwarded-For $remote_addr;
       proxy_set_header Upgrade $http_upgrade;
       proxy_set_header Connection $gradient_connection_header;
-      worker_rlimit_nofile 32768;
     '' + extraConfig;
   };
 
